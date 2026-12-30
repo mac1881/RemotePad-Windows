@@ -1,0 +1,4 @@
+pyautogui
+pyserial
+pillow
+mss
